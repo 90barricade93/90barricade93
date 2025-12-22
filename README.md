@@ -5,59 +5,134 @@
 
 ## 👋 Welcome!
 
-Hi, I’m **Raymond** — a motivated and curious developer with a strong foundation in **AI**, **software**, and **web development**. I'm building a **T-shaped profile**: deep expertise in AI and software development, and broad skills in related tech like cloud and frontend/backend web stacks.
+Hi, I’m **Raymond** — a motivated and curious engineer with a strong foundation in **AI**, **software**, and **web development**. I'm building a **T-shaped profile**: deep expertise in AI and software development, and broad skills in related tech like cloud and frontend/backend web stacks.
 
 <img src="profile-pic (2) (2).png"
      style="display: block; margin-left: auto; margin-right: auto; max-height: 400px;"
      alt="Profile Picture">
 <font size="1">continious learner since 2023 🤓</font>
-## 🔍 What I'm Looking For
+## <a name="readme-top"></a>
 
-- **👨‍🏫 Mentorship** – Eager to learn from experienced professionals in AI, software, and web development.
-- **💼 Internships** – Actively seeking hands-on experience to contribute to real-world, impactful projects.
-- **🚀 Entry-Level Roles** – Ready for a full-time role where I can apply my skills and keep learning on the job.
+# Hi, I’m Raymond 👋
 
+I design and build **end-to-end AI-driven software systems** that solve real business problems.
 
-## 🧠 About Me
+I combine **AI engineering**, **software development**, and **product thinking** to create practical, scalable solutions.  
+Not just prototypes or demos, but **real working systems**.
 
-### 🛠️ Tech Skills
+---
 
-- **Languages**: Python, HTML, CSS, JavaScript (TypeScript), C#, R (basic).
-- **Web Development**:
-  - **Frontend**: React, Next.js, Tailwind CSS, Zustand, TanStack Query.
-  - **Backend**: Express.js, Django, FastAPI, REST APIs.
-  - **Databases**: PostgreSQL, Supabase, Drizzle ORM.
-- **AI & Data**: Machine Learning, neural networks, RAG pipelines, DataCamp-trained.
-- **Cloud & DevOps**: Working with Replit, Docker, Supabase, deployment automation.
-- **Tools**: GitHub, Poetry, Vite, VS Code, Postman, etc.
+## 🧭 What I Do
 
-### ✈️ Interests
+I focus on building **complete platforms and automations**, including:
 
-- **AI & Software**: Love building scalable, meaningful solutions using smart technologies.
-- **Web Development**: Passionate about full-stack development, especially modern, performant UIs.
-- **Cloud**: Exploring cost-effective and scalable cloud architectures.
-- **Flight Simulation**: Enjoying VFR flights in MSFS2020 (VR, single piston aircraft).
+- 🧠 **AI agents & workflows** for analysis, decision support, and automation  
+- 🏗️ **Full-stack platforms** (frontend, backend, database, payments, payouts)  
+- 🔁 **Problem curation systems**: intake → analysis → solution → delivery  
+- 💬 **Chat & interaction systems** for users and clients  
+- 💳 **Payments & payouts** (marketplace-style flows)  
+- ⚙️ **Automations** that reduce manual work and improve business insight  
 
-## 🎯 Goals
+I work from **problem-first thinking**:
+> _Understand the problem → design the system → automate where it matters._
 
-- **Career**: Grow into a T-shaped **AI/Web Developer** with architectural thinking.
-- **Personal**: Speak fluent English and contribute to projects that have real-world impact.
-- **Community**: Be part of an open, inclusive network of learners and professionals.
+---
 
-## 📂 Portfolio
-### 👀 Have a look at my dataCamp portfolio:
-- [dataCamp](https://www.datacamp.com/portfolio/raymonddevries76)
+## 🚀 What I’ve Built
 
-## 🤝 Connect With Me
-Feel free to reach out here on GitHub or via;
-- 💼 [linkedin](https://www.linkedin.com/in/raymond-de-vries76/)
-- 🐦 [twitter](https://x.com/Vries_de_R)
-- 📫 Or just message me here on GitHub!
--------
+### 🛒 Service Marketplace Platform (Custom Build)
 
-<center>
+A fully working platform inspired by **Marktplaats / Fiverr**, built from scratch:
 
-[⬆️ Back to Top ⬆️](#readme-top)
+- User & role system (buyers / sellers)
+- Problem intake & curation flow
+- Purchase & delivery lifecycle
+- Chat system (buyer ↔ seller)
+- Payment handling
+- Payout / earnings system
+- Database-driven architecture
+- AI-assisted analysis & matching
 
-</center>
+This is not a demo — it’s a **real system with real flows**.
 
+---
+
+### 🤖 AI Automations & Agents
+
+I build AI-powered automations that help companies:
+
+- Analyze business problems and bottlenecks  
+- Classify and structure incoming challenges  
+- Generate insights, summaries, or next steps  
+- Support decision-making with context-aware agents  
+
+Focus areas:
+- Operational efficiency  
+- Analysis & research  
+- Content & communication support  
+- Internal tooling
+
+---
+
+## 🧠 How I Think
+
+- Systems > scripts  
+- Products > demos  
+- Long-term maintainability > quick hacks  
+- AI as **leverage**, not a gimmick  
+
+I enjoy **thinking ahead**, exploring edge cases, and designing architectures that can grow.
+
+---
+
+## 🛠️ Tech Stack (Selected)
+
+**Languages**
+- Python, TypeScript / JavaScript, HTML, CSS, C# (basic)
+
+**Frontend**
+- React, Next.js, Tailwind CSS
+
+**Backend**
+- FastAPI, Django, Express.js
+- REST APIs
+
+**Databases**
+- PostgreSQL, Supabase
+
+**AI & Data**
+- Machine Learning, RAG pipelines
+- LLM APIs & local models
+- AI agents & orchestration
+
+**Infra & Tooling**
+- Docker, GitHub, VS Code
+- Deployment & automation tooling
+
+(Tech choices are always driven by the problem, not hype.)
+
+---
+
+## ✈️ Interests (Because Balance Matters)
+
+- AI & software systems
+- Product & architecture thinking
+- Image and video generation (AI art)
+- Flight simulation (MSFS2020, VFR, VR, single piston)
+
+---
+
+## 🤝 Connect
+
+I’m always open to:
+- Exchanging ideas
+- Collaborating on meaningful projects
+- Discussing AI, automation, or system design
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/raymond-de-vries76/)
+- 🐦 [X / Twitter](https://x.com/Vries_de_R)
+- 📫 Or just message me here on GitHub
+
+---
+
+[⬆️ Back to top](#readme-top)
