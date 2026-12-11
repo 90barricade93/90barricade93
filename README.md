@@ -1,6 +1,6 @@
 <a id="readme-top"></a>
 
-![Graffiti street art with a neon Python motif](Graffiti%20Street%20Art%20with%20Neon%20Python.png)
+![90barricade93 - AI en software development](profile-banner.png)
 
 # Hi, I'm Raymond de Vries 👋
 
