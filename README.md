@@ -1,138 +1,76 @@
-<img src="Graffiti Street Art with Neon Python.png">
-<a name="readme-top"></a>
+<a id="readme-top"></a>
 
-# Welcome to My GitHub Profile!
+![Graffiti street art with a neon Python motif](Graffiti%20Street%20Art%20with%20Neon%20Python.png)
 
-## 👋 Welcome!
+# Hi, I'm Raymond de Vries 👋
 
-Hi, I’m **Raymond** — a motivated and curious engineer with a strong foundation in **AI**, **software**, and **web development**. I'm building a **T-shaped profile**: deep expertise in AI and software development, and broad skills in related tech like cloud and frontend/backend web stacks.
+**AI & Software Engineer · Python · TypeScript · Full-stack development**
 
-<img src="profile-pic (2) (2).png"
-     style="display: block; margin-left: auto; margin-right: auto; max-height: 400px;"
-     alt="Profile Picture">
-<font size="1">continious learner since 2023 🤓</font>
-## <a name="readme-top"></a>
+I build AI applications, agents and automations that turn business requirements into working software. My work connects user interfaces, backend services, databases and external APIs.
 
-# Hi, I’m Raymond 👋
+I work across discovery, technical design, prototyping, implementation, testing and deployment. I enjoy taking responsibility for a solution and improving it through feedback from users and other engineers.
 
-I design and build **end-to-end AI-driven software systems** that solve real business problems.
+<img src="profile-portrait.png" alt="Raymond de Vries" width="240">
 
-I combine **AI engineering**, **software development**, and **product thinking** to create practical, scalable solutions.  
-Not just prototypes or demos, but **real working systems**.
+## What I work on
 
----
+- **AI agents and LLM integrations:** connecting models with application features, business workflows and human review.
+- **Full-stack applications:** React and Next.js interfaces, Python backends, databases and API integrations.
+- **Data workflows and dashboards:** ingestion, enrichment, validation, scheduled updates and operational follow-up.
+- **Workflow automation:** reducing manual work while handling errors, exceptions and approval steps.
 
-## 🧭 What I Do
+My experience includes client projects and a contribution to an enterprise AI transformation programme at a Big Four professional services firm.
 
-I focus on building **complete platforms and automations**, including:
+## Selected project experience
 
-- 🧠 **AI agents & workflows** for analysis, decision support, and automation  
-- 🏗️ **Full-stack platforms** (frontend, backend, database, payments, payouts)  
-- 🔁 **Problem curation systems**: intake → analysis → solution → delivery  
-- 💬 **Chat & interaction systems** for users and clients  
-- 💳 **Payments & payouts** (marketplace-style flows)  
-- ⚙️ **Automations** that reduce manual work and improve business insight  
+### Automation workflow marketplace
 
-I work from **problem-first thinking**:
-> _Understand the problem → design the system → automate where it matters._
+Contributed to a live product with React, TypeScript, Supabase, serverless functions and Stripe. The work includes application features, user permissions, API integrations and administration.
 
----
+### Private LLM application
 
-## 🚀 What I’ve Built
+Worked on authenticated application features, file uploads, streaming responses and configurable model providers, including operational testing and deployment.
 
-### 🛒 Service Marketplace Platform (Custom Build)
+### Intelligence dashboards
 
-A fully working platform inspired by **Marktplaats / Fiverr**, built from scratch:
+Built applications that combine external records, signal scoring and follow-up workflows. Implemented scheduled synchronisation, validation, deduplication, preservation of user notes and recovery after interruptions.
 
-- User & role system (buyers / sellers)
-- Problem intake & curation flow
-- Purchase & delivery lifecycle
-- Chat system (buyer ↔ seller)
-- Payment handling
-- Payout / earnings system
-- Database-driven architecture
-- AI-assisted analysis & matching
+### Enterprise agents and workflow automation
 
-This is not a demo — it’s a **real system with real flows**.
+Built and tested agents and workflows with Microsoft Copilot Studio and Power Automate. The work includes prototypes and initial versions for stakeholder validation, human approval steps and enterprise governance requirements.
 
----
+Some of this work is private or client-owned, so not every project is available as a public repository.
 
-### 🤖 AI Automations & Agents
+## Tech I use
 
-I build AI-powered automations that help companies:
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, TypeScript, JavaScript, HTML, CSS |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend and APIs | FastAPI, REST APIs, API and webhook integrations |
+| Data | PostgreSQL, Supabase, SQL, data ingestion and validation |
+| AI and automation | LLM APIs, AI agents, Microsoft Copilot Studio, Power Automate, n8n |
+| Development and delivery | Git, GitHub, Docker, testing, debugging and deployment |
 
-- Analyze business problems and bottlenecks  
-- Classify and structure incoming challenges  
-- Generate insights, summaries, or next steps  
-- Support decision-making with context-aware agents  
+## How I work and learn
 
-Focus areas:
-- Operational efficiency  
-- Analysis & research  
-- Content & communication support  
-- Internal tooling
+I start by understanding the problem and the people using the software. I break work into practical steps, test assumptions and improve the result through feedback.
 
----
+I use AI tools in my work and take responsibility for the result: understanding changes, checking behaviour and investigating failures.
 
-## 🧠 How I Think
+I entered software development through professional training, a Python developer programme, an AI bootcamp and continued practice. My certifications include Azure Fundamentals, GitHub Foundations, IT Specialist – Python and IT Specialist – Software Development.
 
-- Systems > scripts  
-- Products > demos  
-- Long-term maintainability > quick hacks  
-- AI as **leverage**, not a gimmick  
+I'm interested in AI and software engineering roles where I can contribute independently, share knowledge and deepen my skills alongside experienced engineers.
 
-I enjoy **thinking ahead**, exploring edge cases, and designing architectures that can grow.
+## Beyond development
 
----
+I've been gaming since 1996. I enjoy Microsoft Flight Simulator 2020 in VR, creative AI tools, and exploring how software can make complex technology useful.
 
-## 🛠️ Tech Stack (Selected)
+## Connect
 
-**Languages**
-- Python, TypeScript / JavaScript, HTML, CSS, C# (basic)
+- [LinkedIn](https://www.linkedin.com/in/raymond-de-vries76/)
+- [X](https://x.com/Vries_de_R)
 
-**Frontend**
-- React, Next.js, Tailwind CSS
+**Grtz & Smile, Raymond**
 
-**Backend**
-- FastAPI, Django, Express.js
-- REST APIs
-
-**Databases**
-- PostgreSQL, Supabase
-
-**AI & Data**
-- Machine Learning, RAG pipelines
-- LLM APIs & local models
-- AI agents & orchestration
-
-**Infra & Tooling**
-- Docker, GitHub, VS Code
-- Deployment & automation tooling
-
-(Tech choices are always driven by the problem, not hype.)
-
----
-
-## ✈️ Interests (Because Balance Matters)
-
-- AI & software systems
-- Product & architecture thinking
-- Image and video generation (AI art)
-- Flight simulation (MSFS2020, VFR, VR, single piston)
-
----
-
-## 🤝 Connect
-
-I’m always open to:
-- Exchanging ideas
-- Collaborating on meaningful projects
-- Discussing AI, automation, or system design
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/raymond-de-vries76/)
-- 🐦 [X / Twitter](https://x.com/Vries_de_R)
-- 📫 Or just message me here on GitHub
-
----
-
-[⬆️ Back to top](#readme-top)
+[Back to top](#readme-top)
